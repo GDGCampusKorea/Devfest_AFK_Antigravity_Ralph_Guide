@@ -2,6 +2,8 @@
 
 **GDG 2026 DevFest: AFK (Away From Keyboard)** 랄프톤 참가자를 위한 Antigravity CLI(`agy`) 기반 Ralph Loop 실전 가이드입니다.
 
+> 📑 **발표 자료 (Google Slides)**: [[DevFest 26] What is Ralph? Going AFK with Antigravity](https://docs.google.com/presentation/d/1sEuljMk_3sAAvDFy5PIXaiwIovyXuTmQ9zPEG1zbP1s/edit?usp=sharing)
+
 ---
 
 ## 준비물
